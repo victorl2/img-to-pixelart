@@ -175,3 +175,7 @@ and the choices the paper leaves open, lives in
 Maintainer note: pushing a tag matching `vX.Y.Z` triggers the release
 workflow, which builds the static binaries for all supported targets, packages
 them with checksums, and publishes a GitHub Release automatically.
+
+## License
+
+[MIT](LICENSE) — © Victor Ferreira Teixeira da Silva
