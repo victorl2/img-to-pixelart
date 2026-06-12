@@ -1,0 +1,3 @@
+# Binary test fixtures must never go through CRLF conversion.
+tests/fixtures/** -text
+tests/data/** -text

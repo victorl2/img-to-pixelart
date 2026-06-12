@@ -1,0 +1,13 @@
+[package]
+name = "img-to-pixelart"
+version = "0.1.0"
+edition = "2021"
+description = "Convert images to pixel art using Pixelated Image Abstraction (Gerstner et al. 2012)"
+repository = "https://github.com/victorl2/img-to-pixelart"
+
+[dependencies]
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
